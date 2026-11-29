@@ -194,13 +194,25 @@
  {
   "dia": "2026-11-28",
   "saldo_inicio": 3460.3,
-  "realizado": 11.27,
-  "saldo_fim": 3471.57,
-  "fechadas": 24,
-  "pct": 0.003256943039620842,
-  "twr": 0.02055589753419329,
+  "realizado": 5.63,
+  "saldo_fim": 3465.93,
+  "fechadas": 33,
+  "pct": 0.001627026558390891,
+  "twr": 0.018897876736083896,
   "fluxo": 0.0,
-  "ganhos": 17,
-  "perdas": 8
+  "ganhos": 23,
+  "perdas": 11
+ },
+ {
+  "dia": "2026-11-29",
+  "saldo_inicio": 3465.93,
+  "realizado": 7.37,
+  "saldo_fim": 3473.3,
+  "fechadas": 33,
+  "pct": 0.0021264134013093167,
+  "twr": 0.021064474835741143,
+  "fluxo": 0.0,
+  "ganhos": 19,
+  "perdas": 15
  }
 ]
