@@ -24,7 +24,7 @@
     "queda": -151.67,
     "queda_pct": -0.1388715939056548,
     "taxas": 1.43,
-    "media_dia": 4.071960144730672,
+    "media_dia": 4.071361639160865,
     "dias_operados": 21,
     "dias_lucro": 9,
     "melhor_dia": {
@@ -1623,7 +1623,7 @@
     "queda": -100.25,
     "queda_pct": -0.09081191742230033,
     "taxas": 0.83,
-    "media_dia": 0.9745887278809465,
+    "media_dia": 0.9744454807073066,
     "dias_operados": 21,
     "dias_lucro": 9,
     "melhor_dia": {
@@ -2070,7 +2070,7 @@
     "queda": -54.9,
     "queda_pct": -0.052889154351553926,
     "taxas": 0.23,
-    "media_dia": 1.307543238115152,
+    "media_dia": 1.3073504492287547,
     "dias_operados": 16,
     "dias_lucro": 8,
     "melhor_dia": {
@@ -2304,7 +2304,7 @@
     "tipo": "robo",
     "inicio": "2026-11-02 09:48:11",
     "fim": "2026-11-30 15:30:07",
-    "dias": 28.2,
+    "dias": 28.3,
     "resultado": -43.38,
     "pct": -0.043379999999999995,
     "fechamentos": 27,
@@ -2320,7 +2320,7 @@
     "queda": -50.76,
     "queda_pct": -0.05076,
     "taxas": 0.37,
-    "media_dia": -1.5356659586372763,
+    "media_dia": -1.5354395094702857,
     "dias_operados": 14,
     "dias_lucro": 5,
     "melhor_dia": {
