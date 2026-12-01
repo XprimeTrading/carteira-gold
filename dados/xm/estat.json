@@ -7,24 +7,24 @@
     "nome": "XForex01",
     "tipo": "conta",
     "inicio": "2026-11-02 07:35:57",
-    "fim": "2026-12-01 16:08:43",
+    "fim": "2026-12-01 17:09:31",
     "dias": 29.4,
     "resultado": 121.59,
     "pct": 0.12159000000000009,
-    "fechamentos": 444,
+    "fechamentos": 445,
     "ganhos_n": 180,
-    "acerto": 0.40540540540540543,
+    "acerto": 0.4044943820224719,
     "soma_ganhos": 712.0,
     "soma_perdas": -590.41,
     "fl": 1.2059416337799158,
     "payoff": 1.721816666007991,
-    "por_fech": 0.2738513513513515,
+    "por_fech": 0.27323595505618,
     "maior_ganho": 48.97,
     "maior_perda": -15.53,
     "queda": -151.67,
     "queda_pct": -0.1388715939056548,
     "taxas": 1.43,
-    "media_dia": 4.136513641514757,
+    "media_dia": 4.135902879347496,
     "dias_operados": 22,
     "dias_lucro": 10,
     "melhor_dia": {
@@ -1811,6 +1811,10 @@
      {
       "quando": "2026-12-01 16:08:43",
       "r": 121.59
+     },
+     {
+      "quando": "2026-12-01 17:09:31",
+      "r": 121.59
      }
     ],
     "barras": [
@@ -1922,7 +1926,7 @@
      {
       "dia": "2026-12-01",
       "v": 3.32,
-      "n": 72
+      "n": 73
      }
     ]
    },
@@ -1948,7 +1952,7 @@
     "queda": -100.25,
     "queda_pct": -0.09081191742230033,
     "taxas": 0.83,
-    "media_dia": 0.9991726758063033,
+    "media_dia": 0.9990251465287933,
     "dias_operados": 22,
     "dias_lucro": 10,
     "melhor_dia": {
@@ -2404,7 +2408,7 @@
     "queda": -54.9,
     "queda_pct": -0.052889154351553926,
     "taxas": 0.23,
-    "media_dia": 1.3956369829305029,
+    "media_dia": 1.3954302914858976,
     "dias_operados": 18,
     "dias_lucro": 10,
     "melhor_dia": {
@@ -2676,7 +2680,7 @@
     "queda": -50.76,
     "queda_pct": -0.05076,
     "taxas": 0.37,
-    "media_dia": -1.4804202683010996,
+    "media_dia": -1.4802009972187993,
     "dias_operados": 14,
     "dias_lucro": 5,
     "melhor_dia": {
