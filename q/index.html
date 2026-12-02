@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="pt-br"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Quadrante gama × delta</title>
+<style>
+:root{color-scheme:dark}
+body{background:#0e1114;color:#e6e6e6;font:15px -apple-system,Segoe UI,Roboto,Arial;margin:0;padding:14px}
+h1{font-size:17px;margin:0 0 6px}
+.sub{color:#9aa;font-size:13px;margin-bottom:12px}
+.selo{display:inline-block;padding:2px 8px;border-radius:4px;color:#fff;font-weight:600;font-size:12px}
+section{background:#171c21;border-radius:10px;margin-bottom:14px;overflow:hidden}
+.tit{padding:10px 12px;font-weight:700;color:#fff;font-size:15px}
+.corpo{padding:12px}
+.grade{display:grid;grid-template-columns:34px 1fr 1fr;gap:5px;margin-bottom:12px}
+.ax{text-align:center;color:#9aa;font-size:11px;align-self:center}
+.cel{border:1px solid var(--c);border-radius:7px;padding:7px;min-height:48px;opacity:.4;position:relative;font-size:12px}
+.cel b{display:block;font-size:13px}
+.cel.on{opacity:1;background:var(--c);color:#fff;box-shadow:0 0 0 2px #fff inset}
+.cel i{position:absolute;right:6px;top:5px;font-style:normal;font-weight:700;font-size:10px}
+table{width:100%;border-collapse:collapse;font-size:14px}
+td{padding:3px 0;vertical-align:top} td:first-child{color:#9aa;width:42%}
+.vol{margin-top:8px;font-weight:600}
+.hz{color:#cfc08a;margin-top:6px;font-size:13px}
+.av{color:#f0a35e;margin-top:6px;font-size:13px}
+.velho{color:#f05e5e;font-weight:700}
+</style></head><body>
+<h1>Quadrante gama × delta</h1>
+<div class="sub" id="sub">carregando…</div>
+<div id="cards"></div>
+<div class="sub">Gama = lado do preço em relação à virada de gama (0DTE). Delta = sinal do DEX líquido dos formadores. Atualiza sozinho a cada 2 min.</div>
+<script>
+const URLS=[
+ "https://api.github.com/repos/XprimeTrading/carteira-gold/contents/q.json?ref=painel-q",
+ "https://raw.githubusercontent.com/XprimeTrading/carteira-gold/painel-q/q.json"];
+const COR={Q1:"#2e7d5b",Q2:"#2e6b7d",Q3:"#a33b3b",Q4:"#c0392b"};
+const ROT={Q1:"faixa, viés alta",Q2:"faixa, viés baixa",Q3:"expansão de baixa",Q4:"squeeze de alta"};
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const fmt=(v,d=2)=>v==null?"—":Number(v).toLocaleString("pt-BR",{minimumFractionDigits:d,maximumFractionDigits:d});
+async function pega(){
+  for(const u of URLS){
+    try{
+      const r=await fetch(u+(u.includes("?")?"&":"?")+"t="+Date.now(),{cache:"no-store",headers:u.includes("api.github")?{"Accept":"application/vnd.github.raw+json"}:{}});
+      if(r.ok) return await r.json();
+    }catch(e){}
+  }
+  return null;
+}
+function cel(a,q){const on=a.quad===q;return `<div class="cel${on?" on":""}" style="--c:${COR[q]}"><b>${q}</b>${ROT[q]}${on?"<i>AQUI</i>":""}</div>`;}
+async function roda(){
+  const d=await pega();
+  if(!d){document.getElementById("sub").textContent="sem dados agora (tentando de novo em 2 min)";return;}
+  const idade=(Date.now()/1000-d.epoch)/60;
+  const selo=d.em_ny?`<span class="selo" style="background:#2e7d5b">AO VIVO · sessão de NY</span>`:`<span class="selo" style="background:#7a5b1e">FORA DE NY · vale o último de NY</span>`;
+  document.getElementById("sub").innerHTML=`${selo} &nbsp; dado de ${esc(d.hora.slice(11,16))} (Brasília)`+(idade>15?` <span class="velho">· parado há ${Math.round(idade)} min</span>`:"");
+  document.getElementById("cards").innerHTML=d.ativos.map(a=>{
+    const cab=a.quad?`<div class="tit" style="background:${COR[a.quad]}">${esc(a.nome)} · ${a.quad} ${esc(a.quad_nome)}</div>`
+                    :`<div class="tit" style="background:#555">${esc(a.nome)} · indefinido (gama ${esc(a.gama)}, delta ${esc(a.delta)})</div>`;
+    const grade=`<div class="grade"><div></div><div class="ax">delta +<br>comprados</div><div class="ax">delta −<br>vendidos</div>
+      <div class="ax">γ+</div>${cel(a,"Q1")}${cel(a,"Q2")}<div class="ax">γ−</div>${cel(a,"Q4")}${cel(a,"Q3")}</div>`;
+    const hz=a.horizontes&&a.horizontes.length?`<tr><td>Horizontes</td><td>${a.horizontes.map(h=>esc(h[0])+" γ"+(h[1]=="-"?"−":"+")).join(" · ")}</td></tr>`:"";
+    return `<section>${cab}<div class="corpo">${grade}<table>
+      <tr><td>Preço</td><td>${fmt(a.preco)}</td></tr>
+      <tr><td>Virada de gama</td><td>${fmt(a.virada)} <span style="color:#9aa">(${a.dist==null?"—":(a.dist>0?"+":"")+fmt(a.dist)})</span></td></tr>
+      <tr><td>Gama</td><td>γ${a.gama=="-"?"−":a.gama} · GEX ${fmt(a.gex,1)}</td></tr>
+      <tr><td>Delta (DEX)</td><td>${fmt(a.dex,1)} <span style="color:#9aa">${esc(a.dex_un)}</span></td></tr>${hz}</table>
+      ${a.vol?`<div class="vol">${esc(a.vol)}</div>`:""}${a.txt_h?`<div class="hz">${esc(a.txt_h)}</div>`:""}
+      ${(a.avisos||[]).map(x=>`<div class="av">⚠ ${esc(x)}</div>`).join("")}</div></section>`;
+  }).join("");
+}
+roda(); setInterval(roda,120000);
+</script>
+</body></html>
