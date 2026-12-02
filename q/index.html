@@ -28,7 +28,7 @@ td{padding:3px 0;vertical-align:top} td:first-child{color:#9aa;width:42%}
 <h1>Quadrante gama × delta</h1>
 <div class="sub" id="sub">carregando…</div>
 <div id="cards"></div>
-<div class="sub">Gama = lado do preço em relação à virada de gama (0DTE). Delta = sinal do DEX líquido dos formadores. Atualiza sozinho a cada 2 min.</div>
+<div class="sub">Gama = lado do preço em relação à virada de gama (0DTE). Delta = sinal do DEX líquido dos formadores. Atualiza sozinho a cada 1 min.</div>
 <script>
 const URLS=[
  "https://api.github.com/repos/XprimeTrading/carteira-gold/contents/q.json?ref=painel-q",
@@ -68,6 +68,6 @@ async function roda(){
       ${(a.avisos||[]).map(x=>`<div class="av">⚠ ${esc(x)}</div>`).join("")}</div></section>`;
   }).join("");
 }
-roda(); setInterval(roda,120000);
+roda(); setInterval(roda,90000);
 </script>
 </body></html>
