@@ -8,7 +8,7 @@
     "tipo": "conta",
     "inicio": "2026-11-02 07:35:57",
     "fim": "2026-12-04 17:04:41",
-    "dias": 32.4,
+    "dias": 32.5,
     "resultado": 106.14,
     "pct": 0.10614000000000005,
     "fechamentos": 555,
@@ -24,7 +24,7 @@
     "queda": -151.67,
     "queda_pct": -0.1388715939056548,
     "taxas": 1.43,
-    "media_dia": 3.2710303957844107,
+    "media_dia": 3.270610661528362,
     "dias_operados": 25,
     "dias_lucro": 10,
     "melhor_dia": {
@@ -2391,7 +2391,7 @@
     "tipo": "robo",
     "inicio": "2026-11-02 07:35:57",
     "fim": "2026-12-04 03:12:16",
-    "dias": 32.4,
+    "dias": 32.5,
     "resultado": 31.03,
     "pct": 0.031030000000000026,
     "fechamentos": 81,
@@ -2407,7 +2407,7 @@
     "queda": -100.25,
     "queda_pct": -0.09081191742230033,
     "taxas": 0.83,
-    "media_dia": 0.9562848424834209,
+    "media_dia": 0.9561621332883465,
     "dias_operados": 25,
     "dias_lucro": 11,
     "melhor_dia": {
@@ -2894,7 +2894,7 @@
     "queda": -54.9,
     "queda_pct": -0.052889154351553926,
     "taxas": 0.23,
-    "media_dia": 1.184494810759982,
+    "media_dia": 1.1843424013816661,
     "dias_operados": 20,
     "dias_lucro": 10,
     "melhor_dia": {
@@ -3196,7 +3196,7 @@
     "queda": -50.76,
     "queda_pct": -0.05076,
     "taxas": 0.37,
-    "media_dia": -1.3514991054272119,
+    "media_dia": -1.35132519075267,
     "dias_operados": 15,
     "dias_lucro": 5,
     "melhor_dia": {
