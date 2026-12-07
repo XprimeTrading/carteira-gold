@@ -1,16 +1,16 @@
 {
   "pregao": "2026-12-07",
-  "gerado": "07/12/2026 09:02",
+  "gerado": "07/12/2026 09:07",
   "mesas": {
     "xcrypto": {
-      "r": -7.37,
-      "a": 2.32,
+      "r": -8.48,
+      "a": 1.31,
       "n": null,
       "g": null,
       "p": null,
-      "abertas": 35,
+      "abertas": 36,
       "pendentes": 0,
-      "saldo": 3564.94,
+      "saldo": 3564.96,
       "corretora": "Bybit",
       "dia": "2026-12-07",
       "por_agente": {}
@@ -19,7 +19,7 @@
   "robos_xgold": [],
   "cripto": {
     "estrategias": "165 estratégias",
-    "abertas": 35
+    "abertas": 36
   },
   "minerando": false,
   "ultima_estrategia": "06/12 11:01",
