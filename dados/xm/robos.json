@@ -9,33 +9,33 @@
   "hoje": -1.67,
   "ganhos": 31,
   "abertas": 1,
-  "flutuante": 0.55,
+  "flutuante": 0.34,
   "ultima": "2026-12-07 03:15:00"
  },
  {
   "robo": "robo_x2",
   "nome": "XPrime002",
   "magic": null,
-  "status": "ativo",
+  "status": "operando",
   "resultado": 38.33,
   "fechadas": 41,
   "hoje": 0,
   "ganhos": 21,
-  "abertas": 0,
-  "flutuante": 0,
-  "ultima": "2026-12-03 12:41:51"
+  "abertas": 2,
+  "flutuante": -0.76,
+  "ultima": "2026-12-07 15:35:00"
  },
  {
   "robo": "robo_x3",
   "nome": "XPrime003",
   "magic": null,
-  "status": "operando",
-  "resultado": -42.88,
-  "fechadas": 30,
-  "hoje": 0.85,
-  "ganhos": 15,
-  "abertas": 1,
-  "flutuante": 7.11,
-  "ultima": "2026-12-07 15:00:00"
+  "status": "ativo",
+  "resultado": -39.03,
+  "fechadas": 31,
+  "hoje": 4.7,
+  "ganhos": 16,
+  "abertas": 0,
+  "flutuante": 0,
+  "ultima": "2026-12-07 15:36:42"
  }
 ]
