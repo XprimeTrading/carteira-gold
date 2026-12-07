@@ -4,13 +4,13 @@
   "nome": "XPrime001",
   "magic": null,
   "status": "operando",
-  "resultado": 31.03,
-  "fechadas": 81,
-  "hoje": 0,
+  "resultado": 29.36,
+  "fechadas": 82,
+  "hoje": -1.67,
   "ganhos": 31,
   "abertas": 1,
-  "flutuante": -1.41,
-  "ultima": "2026-12-07 01:55:00"
+  "flutuante": -0.16,
+  "ultima": "2026-12-07 03:15:00"
  },
  {
   "robo": "robo_x2",
