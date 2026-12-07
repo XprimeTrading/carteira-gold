@@ -3,14 +3,14 @@
   "robo": "robo_x1",
   "nome": "XPrime001",
   "magic": null,
-  "status": "operando",
-  "resultado": 29.36,
-  "fechadas": 82,
-  "hoje": -1.67,
+  "status": "ativo",
+  "resultado": 28.63,
+  "fechadas": 83,
+  "hoje": -2.4,
   "ganhos": 31,
-  "abertas": 1,
-  "flutuante": -0.86,
-  "ultima": "2026-12-07 03:15:00"
+  "abertas": 0,
+  "flutuante": 0,
+  "ultima": "2026-12-07 17:00:00"
  },
  {
   "robo": "robo_x2",
@@ -22,7 +22,7 @@
   "hoje": 0,
   "ganhos": 21,
   "abertas": 2,
-  "flutuante": -6.15,
+  "flutuante": -4.61,
   "ultima": "2026-12-07 15:35:00"
  },
  {
