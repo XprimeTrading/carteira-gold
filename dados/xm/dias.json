@@ -314,13 +314,13 @@
  {
   "dia": "2026-12-07",
   "saldo_inicio": 1170.21,
-  "realizado": 58.23,
-  "saldo_fim": 1228.44,
-  "fechadas": 17,
-  "pct": 0.04975726577749253,
-  "twr": 0.22843750517019323,
+  "realizado": 44.56,
+  "saldo_fim": 1214.77,
+  "fechadas": 19,
+  "pct": 0.038081850027994496,
+  "twr": 0.2147748051701932,
   "fluxo": 0.0,
   "ganhos": 9,
-  "perdas": 8
+  "perdas": 10
  }
 ]
