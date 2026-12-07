@@ -20,7 +20,7 @@
    "acerto": 0.3780487804878049,
    "payoff": 1.8361157694048933,
    "fl": 1.1160703696382686,
-   "por_semana": 16.257483830091513,
+   "por_semana": 16.255565613904242,
    "seq_atual": 4,
    "seq_max": 9,
    "desde": "2026-11-02 07:35:57"
@@ -30,7 +30,7 @@
    "sem_stop": 1,
    "no_stop": 0,
    "no_alvo": 0,
-   "flutuante": 0.35
+   "flutuante": 0.23
   }
  },
  {
@@ -54,7 +54,7 @@
    "acerto": 0.5121951219512195,
    "payoff": 1.2814898768739373,
    "fl": 1.3455643707176344,
-   "por_semana": 8.149215741011309,
+   "por_semana": 8.148251795717176,
    "seq_atual": 0,
    "seq_max": 6,
    "desde": "2026-11-02 09:43:41"
@@ -88,17 +88,17 @@
    "acerto": 0.5,
    "payoff": 0.5754875754875756,
    "fl": 0.5754875754875756,
-   "por_semana": 5.963369932317964,
+   "por_semana": 5.962664481312732,
    "seq_atual": 0,
    "seq_max": 3,
    "desde": "2026-11-02 09:48:11"
   },
   "aberto": {
-   "posicoes": 0,
-   "sem_stop": 0,
+   "posicoes": 1,
+   "sem_stop": 1,
    "no_stop": 0,
    "no_alvo": 0,
-   "flutuante": 0
+   "flutuante": 0.91
   }
  }
 ]
