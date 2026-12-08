@@ -3375,8 +3375,28 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-12-08 15:30:01",
-  "saldo": 1099.81,
+  "quando": "2026-12-08 16:03:06",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-12-08 16:03:06",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-12-08 16:03:06",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-12-08 16:03:06",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-12-08 16:03:06",
+  "saldo": 1093.93,
   "tipo": "patrimonio"
  }
 ]
