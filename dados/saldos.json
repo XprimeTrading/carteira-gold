@@ -1,21 +1,21 @@
 {
- "exportado": "2026-12-08T18:21:53+00:00",
+ "exportado": "2026-12-08T18:27:52+00:00",
  "hfm": {
   "saldo": 1473.02,
-  "patrimonio": 1472.01,
+  "patrimonio": 1472.85,
   "capital": 1498.0
  },
  "exness": {
   "saldo": 1092.69,
-  "patrimonio": 1091.68,
+  "patrimonio": 1092.49,
   "capital": 1238.56
  },
  "bybit": {
-  "saldo": 3553.24,
-  "patrimonio": 3557.51,
-  "exportado": "2026-12-08T18:21:53+00:00",
+  "saldo": 3553.25,
+  "patrimonio": 3557.64,
+  "exportado": "2026-12-08T18:27:52+00:00",
   "capital": 3406.46
  },
  "capital": 6143.02,
- "total": 6121.2
+ "total": 6122.98
 }
