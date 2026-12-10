@@ -24,7 +24,7 @@
     "queda": -153.82,
     "queda_pct": -0.13150155592791443,
     "taxas": 1.43,
-    "media_dia": 2.0414393123769154,
+    "media_dia": 2.041215073747343,
     "dias_operados": 29,
     "dias_lucro": 12,
     "melhor_dia": {
@@ -3183,7 +3183,7 @@
     "queda": -100.25,
     "queda_pct": -0.09081191742230033,
     "taxas": 0.83,
-    "media_dia": 0.6194730583611131,
+    "media_dia": 0.6194050133358108,
     "dias_operados": 29,
     "dias_lucro": 12,
     "melhor_dia": {
@@ -3722,7 +3722,7 @@
     "queda": -54.9,
     "queda_pct": -0.052889154351553926,
     "taxas": 0.23,
-    "media_dia": 0.34839502173162545,
+    "media_dia": 0.34835666311734936,
     "dias_operados": 23,
     "dias_lucro": 10,
     "melhor_dia": {
@@ -4063,7 +4063,7 @@
     "queda": -50.76,
     "queda_pct": -0.05076,
     "taxas": 0.37,
-    "media_dia": -1.0317891534578563,
+    "media_dia": -1.0316755431335538,
     "dias_operados": 16,
     "dias_lucro": 6,
     "melhor_dia": {
