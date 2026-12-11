@@ -440,7 +440,7 @@ button:focus-visible,.tag:focus-visible,.sala:focus-visible{outline:2px solid va
 
   <section class="bloco ouro" id="fd-unif" aria-label="Resultado da estratégia ao vivo">
     <div class="cab-mensal"><div><p class="sec"><b>Ao vivo</b></p><h2>Resultado da <em>estratégia</em></h2>
-      <p class="note" id="fd-u-sub">Lidas direto da corretora: a XCrypto01 em conta real; a XForex01 em conta real até 12/11/2026, numa demo da Exness desde 13/11 (só robôs), mais a 2ª Exness real desde 22/11 (só robôs) e a HFM real desde 25/11. O saldo total é o saldo real de todas as contas agora. O % de cada carteira é sobre os US$ 4.000 da estratégia; o patrimônio é o saldo de cada conta agora.</p></div>
+      <p class="note" id="fd-u-sub">Lidas direto da corretora: a XCrypto01 em conta real; a XForex01 em conta real até 12/11/2026, numa demo da Exness desde 13/11 (só robôs), mais a 2ª Exness real desde 22/11 (só robôs) e a HFM real desde 25/11. O saldo total é o saldo real de todas as contas agora. O % de cada carteira é sobre o que foi depositado nas contas dela (depósitos − saques); o patrimônio é o saldo de cada conta agora.</p></div>
 </div>
     <div class="vt-hero">
       <div class="vt-k saldo"><p class="k">Saldo total agora</p><p class="v" id="fd-u-saldo">—</p><p class="s" id="fd-u-saldo-s">saldo real das contas: HFM + Exness + Bybit</p></div>
@@ -1744,6 +1744,10 @@ function fundoVivo(){  // resultado unificado do total (12/11/2026): US$ das dua
       if(S.hfm||S.exness)put("fd-u-fx",usdBR(v("hfm")+v("exness")));if(S.bybit)put("fd-u-cr",usdBR(v("bybit")));  /* XForex01 = Exness + HFM reais */
       if(+S.capital>0){const r=+S.total-+S.capital;put("fd-u-pk","Retorno sobre "+usdBR(+S.capital)+" aportados");  /* 06/12/2026: retorno sobre o capital real (depósitos − saques) */
         put("fd-u-pct",pctBR(r/+S.capital),r);put("fd-u-usd",`${r>=0?"+":"−"}${usdBR(Math.abs(r))} sobre o que foi depositado nas 3 contas`)}
+      if(+S.capital>0){  /* 11/12/2026: cards das carteiras e resultado de hoje sobre o capital real aportado (não mais US$ 4.000) */
+        const cap=k=>S[k]?(+S[k].capital||0):0,sub=(id,r,c)=>{const e=$(id);e.textContent="";e.append(el("b",r>0?"pos":r<0?"neg":"",pctBR(r/c)),document.createTextNode(` sobre ${usdBR(c)} aportados · ${r>=0?"+":"−"}${usdBR(Math.abs(r))}`))};
+        const cfx=cap("hfm")+cap("exness");if(cfx>0)sub("fd-u-fx-s",v("hfm")+v("exness")-cfx,cfx);if(cap("bybit")>0)sub("fd-u-cr-s",v("bybit")-cap("bybit"),cap("bybit"));
+        put("fd-u-hoje",pctBR(vh/+S.capital),vh)}
       put("fd-u-saldo-s","saldo real: "+[["HFM","hfm"],["Exness","exness"],["Bybit","bybit"]].filter(([,k])=>S[k]).map(([n,k])=>n+" "+p(k)).join(" + "))});put("fd-u-cr",cc?usdBR(pc):"—");
     const linha=(id,v,txt)=>{const e=$(id);e.textContent="";const b=el("b",v>0?"pos":v<0?"neg":"",pctBR(v/BASE));e.append(b,document.createTextNode(" do total · "+txt))};
     linha("fd-u-fx-s",fx,`${fx>=0?"+":"−"}${usdBR(Math.abs(fx))} desde 01/11`);
