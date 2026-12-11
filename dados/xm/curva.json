@@ -4260,8 +4260,38 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-12-11 08:45:01",
-  "saldo": 1050.9,
+  "quando": "2026-12-11 08:45:51",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-12-11 08:45:51",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-12-11 08:45:52",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-12-11 08:45:52",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-12-11 08:46:01",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-12-11 08:46:01",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-12-11 08:46:01",
+  "saldo": 1049.4,
   "tipo": "patrimonio"
  }
 ]
