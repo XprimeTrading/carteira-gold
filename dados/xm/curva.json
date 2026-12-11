@@ -4420,8 +4420,18 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-12-11 11:30:20",
-  "saldo": 1164.36,
+  "quando": "2026-12-11 12:26:22",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-12-11 12:26:22",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-12-11 12:26:22",
+  "saldo": 1163.78,
   "tipo": "patrimonio"
  }
 ]
