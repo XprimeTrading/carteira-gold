@@ -1739,7 +1739,7 @@ function fundoVivo(){  // resultado unificado do total (12/11/2026): US$ das dua
     put("fd-u-pct",pctBR(tot/BASE),tot);const pat=c=>c?(+c.patrimonio||0):0,pf=pat(cf),pc=pat(cc);put("fd-u-usd",`${tot>=0?"+":"−"}${usdBR(Math.abs(tot))} de resultado`);
     put("fd-u-saldo",usdBR(pf+pc));put("fd-u-fx",usdBR(pf));
     // 25/11/2026 (pedido do usuário): o saldo total é o REAL das contas (HFM + Exness + Bybit, dados/saldos.json)
-    pega("saldos").then(S=>{if(!S||!(+S.total))return;put("fd-u-saldo",usdBR(+S.total));
+    pega("saldos").then(S=>{S=(S&&+S.total)?(window.SALDO_ULT=S):window.SALDO_ULT;if(!S)return;  /* 11/12/2026: se a leitura falhar, usa o ultimo saldo bom (antes ficava o numero velho sobre US$ 4.000) */put("fd-u-saldo",usdBR(+S.total));
       const p=k=>S[k]?usdBR(+S[k].patrimonio):null,v=k=>S[k]?+S[k].patrimonio:0;
       if(S.hfm||S.exness)put("fd-u-fx",usdBR(v("hfm")+v("exness")));if(S.bybit)put("fd-u-cr",usdBR(v("bybit")));  /* XForex01 = Exness + HFM reais */
       if(+S.capital>0){const r=+S.total-+S.capital;put("fd-u-pk","Retorno sobre "+usdBR(+S.capital)+" aportados");  /* 06/12/2026: retorno sobre o capital real (depósitos − saques) */
