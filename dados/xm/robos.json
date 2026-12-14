@@ -4,13 +4,13 @@
   "nome": "XPrime001",
   "magic": null,
   "status": "ativo",
-  "resultado": 23.49,
-  "fechadas": 90,
-  "hoje": 0.0,
-  "ganhos": 32,
+  "resultado": 26.8,
+  "fechadas": 92,
+  "hoje": 3.31,
+  "ganhos": 33,
   "abertas": 0,
   "flutuante": 0,
-  "ultima": "2026-12-11 02:52:06"
+  "ultima": "2026-12-14 12:19:01"
  },
  {
   "robo": "robo_x2",
@@ -19,7 +19,7 @@
   "status": "ativo",
   "resultado": 3.11,
   "fechadas": 49,
-  "hoje": -10.07,
+  "hoje": 0,
   "ganhos": 21,
   "abertas": 0,
   "flutuante": 0,
@@ -29,13 +29,13 @@
   "robo": "robo_x3",
   "nome": "XPrime003",
   "magic": null,
-  "status": "ativo",
+  "status": "operando",
   "resultado": -39.17,
   "fechadas": 33,
-  "hoje": -0.14,
+  "hoje": 0,
   "ganhos": 17,
-  "abertas": 0,
-  "flutuante": 0,
-  "ultima": "2026-12-11 15:58:08"
+  "abertas": 1,
+  "flutuante": 13.3,
+  "ultima": "2026-12-14 07:30:01"
  }
 ]
