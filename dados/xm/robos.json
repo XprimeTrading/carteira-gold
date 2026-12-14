@@ -29,13 +29,13 @@
   "robo": "robo_x3",
   "nome": "XPrime003",
   "magic": null,
-  "status": "operando",
-  "resultado": -39.17,
-  "fechadas": 33,
-  "hoje": 0,
-  "ganhos": 17,
-  "abertas": 1,
-  "flutuante": 10.1,
-  "ultima": "2026-12-14 07:30:01"
+  "status": "ativo",
+  "resultado": -31.15,
+  "fechadas": 34,
+  "hoje": 8.02,
+  "ganhos": 18,
+  "abertas": 0,
+  "flutuante": 0,
+  "ultima": "2026-12-14 14:12:37"
  }
 ]
