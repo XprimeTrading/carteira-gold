@@ -1,16 +1,16 @@
 {
   "pregao": "2026-12-15",
-  "gerado": "15/12/2026 04:37",
+  "gerado": "15/12/2026 04:42",
   "mesas": {
     "xcrypto": {
-      "r": -2.03,
-      "a": 26.28,
+      "r": -2.02,
+      "a": 26.97,
       "n": null,
       "g": null,
       "p": null,
       "abertas": 41,
       "pendentes": 0,
-      "saldo": 3563.38,
+      "saldo": 3563.28,
       "corretora": "Bybit",
       "dia": "2026-12-15",
       "por_agente": {}
