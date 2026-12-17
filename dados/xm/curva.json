@@ -1,301 +1,21 @@
 [
  {
-  "quando": "2026-11-02 07:35:57",
+  "quando": "2026-11-12 22:27:03",
   "saldo": 0.0,
   "tipo": "saldo"
  },
  {
-  "quando": "2026-11-02 09:43:41",
+  "quando": "2026-11-12 22:28:31",
   "saldo": 0.0,
   "tipo": "saldo"
  },
  {
-  "quando": "2026-11-02 09:48:11",
+  "quando": "2026-11-12 22:36:09",
   "saldo": 0.0,
   "tipo": "saldo"
  },
  {
-  "quando": "2026-11-02 09:48:11",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-02 09:48:11",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-02 10:20:00",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-02 15:00:00",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-03 04:10:06",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-03 04:10:14",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-03 08:46:35",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-03 10:07:55",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-03 10:56:26",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-03 12:45:00",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-03 14:00:00",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-03 14:46:18",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-03 15:28:52",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-04 03:14:02",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-04 06:08:24",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-04 07:35:52",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-04 07:54:42",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-04 08:20:06",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-04 11:07:57",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-04 14:00:00",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-04 15:33:52",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-04 18:45:51",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-05 02:52:23",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-05 07:23:18",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-05 07:33:43",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-05 12:00:00",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-05 12:45:00",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-05 16:37:41",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-05 17:54:30",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-05 23:53:00",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-06 03:27:29",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-06 17:00:00",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-09 02:14:42",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-09 03:40:23",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-09 08:29:19",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-09 08:33:49",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-09 12:00:00",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-09 12:45:00",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-09 18:49:04",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-09 23:53:00",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-09 23:53:00",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-10 04:36:43",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-11 03:35:00",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-11 07:33:13",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-11 12:45:00",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-11 13:59:35",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-11 14:00:00",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-11 15:41:15",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-11 16:32:35",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-12 08:53:59",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-12 09:17:51",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-12 10:28:34",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-12 10:55:14",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-12 12:50:46",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-12 15:04:18",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-12 15:18:23",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-13 02:05:00",
+  "quando": "2026-11-12 22:37:59",
   "saldo": 0.0,
   "tipo": "saldo"
  },
@@ -305,37 +25,7 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-11-13 04:35:00",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-13 05:05:00",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-13 05:05:00",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-13 07:30:00",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-13 07:43:00",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-13 07:43:00",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-13 07:45:00",
+  "quando": "2026-11-13 07:42:55",
   "saldo": 0.0,
   "tipo": "saldo"
  },
@@ -350,12 +40,17 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-11-13 14:15:48",
+  "quando": "2026-11-13 14:20:42",
   "saldo": 0.0,
   "tipo": "saldo"
  },
  {
-  "quando": "2026-11-13 14:15:48",
+  "quando": "2026-11-13 14:20:43",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-11-13 14:20:43",
   "saldo": 0.0,
   "tipo": "saldo"
  },
@@ -365,32 +60,12 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-11-16 01:45:00",
+  "quando": "2026-11-13 16:22:16",
   "saldo": 0.0,
   "tipo": "saldo"
  },
  {
-  "quando": "2026-11-16 05:36:00",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-16 07:47:00",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-16 07:50:00",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-16 07:50:00",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-16 07:50:00",
+  "quando": "2026-11-16 02:16:57",
   "saldo": 0.0,
   "tipo": "saldo"
  },
@@ -410,7 +85,7 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-11-16 14:00:00",
+  "quando": "2026-11-16 14:00:01",
   "saldo": 0.0,
   "tipo": "saldo"
  },
@@ -420,16 +95,6 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-11-17 03:05:01",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-17 03:05:02",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
   "quando": "2026-11-17 03:43:13",
   "saldo": 0.0,
   "tipo": "saldo"
@@ -440,57 +105,17 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-11-17 03:45:00",
+  "quando": "2026-11-17 05:06:58",
   "saldo": 0.0,
   "tipo": "saldo"
  },
  {
-  "quando": "2026-11-17 03:45:00",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-17 04:36:00",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-17 05:06:57",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-17 05:10:00",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-17 05:10:01",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-17 06:31:01",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-17 06:39:56",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-17 07:30:01",
+  "quando": "2026-11-17 06:39:57",
   "saldo": 0.0,
   "tipo": "saldo"
  },
  {
   "quando": "2026-11-17 08:46:56",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-17 10:01:00",
   "saldo": 0.0,
   "tipo": "saldo"
  },
@@ -505,12 +130,12 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-11-17 10:01:03",
+  "quando": "2026-11-17 10:01:02",
   "saldo": 0.0,
   "tipo": "saldo"
  },
  {
-  "quando": "2026-11-17 11:20:01",
+  "quando": "2026-11-17 10:01:03",
   "saldo": 0.0,
   "tipo": "saldo"
  },
@@ -520,32 +145,7 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-11-18 02:05:01",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
   "quando": "2026-11-18 02:34:05",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-18 04:05:00",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-18 04:05:01",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-18 07:06:01",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-18 07:30:01",
   "saldo": 0.0,
   "tipo": "saldo"
  },
@@ -555,22 +155,12 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-11-18 09:03:01",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-18 09:40:00",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
   "quando": "2026-11-18 09:53:11",
   "saldo": 0.0,
   "tipo": "saldo"
  },
  {
-  "quando": "2026-11-18 09:54:58",
+  "quando": "2026-11-18 09:54:59",
   "saldo": 0.0,
   "tipo": "saldo"
  },
@@ -580,7 +170,7 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-11-18 09:59:39",
+  "quando": "2026-11-18 09:59:40",
   "saldo": 0.0,
   "tipo": "saldo"
  },
@@ -590,37 +180,47 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-11-18 15:00:00",
+  "quando": "2026-11-18 15:00:39",
   "saldo": 0.0,
   "tipo": "saldo"
  },
  {
-  "quando": "2026-11-18 15:03:53",
+  "quando": "2026-11-18 15:10:19",
   "saldo": 0.0,
   "tipo": "saldo"
  },
  {
-  "quando": "2026-11-19 01:31:02",
+  "quando": "2026-11-19 02:02:20",
   "saldo": 0.0,
   "tipo": "saldo"
  },
  {
-  "quando": "2026-11-19 04:44:00",
+  "quando": "2026-11-19 02:33:28",
   "saldo": 0.0,
   "tipo": "saldo"
  },
  {
-  "quando": "2026-11-19 04:45:00",
+  "quando": "2026-11-19 02:44:56",
   "saldo": 0.0,
   "tipo": "saldo"
  },
  {
-  "quando": "2026-11-19 04:55:00",
+  "quando": "2026-11-19 03:02:48",
   "saldo": 0.0,
   "tipo": "saldo"
  },
  {
-  "quando": "2026-11-19 05:06:57",
+  "quando": "2026-11-19 03:07:47",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-11-19 04:46:30",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-11-19 05:06:58",
   "saldo": 0.0,
   "tipo": "saldo"
  },
@@ -630,77 +230,372 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-11-19 07:33:00",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
   "quando": "2026-11-19 13:59:47",
   "saldo": 0.0,
   "tipo": "saldo"
  },
  {
-  "quando": "2026-11-19 22:57:18",
+  "quando": "2026-11-19 19:05:00",
   "saldo": 0.0,
   "tipo": "saldo"
  },
  {
-  "quando": "2026-11-20 04:05:00",
+  "quando": "2026-11-19 19:20:13",
   "saldo": 0.0,
   "tipo": "saldo"
  },
  {
-  "quando": "2026-11-20 04:05:01",
+  "quando": "2026-11-19 19:20:31",
   "saldo": 0.0,
   "tipo": "saldo"
  },
  {
-  "quando": "2026-11-20 05:12:00",
+  "quando": "2026-11-19 23:29:24",
   "saldo": 0.0,
   "tipo": "saldo"
  },
  {
-  "quando": "2026-11-20 06:37:00",
+  "quando": "2026-11-20 01:36:14",
   "saldo": 0.0,
   "tipo": "saldo"
  },
  {
-  "quando": "2026-11-20 07:30:00",
+  "quando": "2026-11-20 01:36:14",
   "saldo": 0.0,
   "tipo": "saldo"
  },
  {
-  "quando": "2026-11-20 07:47:47",
+  "quando": "2026-11-20 01:36:25",
   "saldo": 0.0,
   "tipo": "saldo"
  },
  {
-  "quando": "2026-11-20 07:53:03",
+  "quando": "2026-11-20 01:37:12",
   "saldo": 0.0,
   "tipo": "saldo"
  },
  {
-  "quando": "2026-11-20 08:08:21",
+  "quando": "2026-11-20 02:40:20",
   "saldo": 0.0,
   "tipo": "saldo"
  },
  {
-  "quando": "2026-11-20 15:00:01",
+  "quando": "2026-11-20 02:43:41",
   "saldo": 0.0,
   "tipo": "saldo"
  },
  {
-  "quando": "2026-11-20 15:50:55",
+  "quando": "2026-11-20 03:05:11",
   "saldo": 0.0,
   "tipo": "saldo"
  },
  {
-  "quando": "2026-11-20 23:28:01",
+  "quando": "2026-11-20 03:16:17",
   "saldo": 0.0,
   "tipo": "saldo"
  },
  {
-  "quando": "2026-11-20 23:28:02",
+  "quando": "2026-11-20 03:16:20",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-11-20 03:24:39",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-11-20 03:26:50",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-11-20 03:26:50",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-11-20 03:26:50",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-11-20 03:26:50",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-11-20 03:26:50",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-11-20 03:26:50",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-11-20 03:26:50",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-11-20 03:26:50",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-11-20 03:26:50",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-11-20 03:26:50",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-11-20 03:26:51",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-11-20 03:26:51",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-11-20 03:26:51",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-11-20 03:26:51",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-11-20 03:37:11",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-11-20 03:58:30",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-11-20 04:07:31",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-11-20 04:12:55",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-11-20 05:02:56",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-11-20 05:02:58",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-11-20 12:23:50",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-11-20 12:23:51",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-11-20 12:24:22",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-11-20 12:24:24",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-11-20 12:24:43",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-11-20 12:30:41",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-11-20 15:31:53",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-11-20 16:21:38",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-11-20 16:26:25",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-11-20 16:28:41",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-11-20 16:32:05",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-11-20 16:35:20",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-11-20 16:37:24",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-11-20 16:38:34",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-11-20 16:40:10",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-11-20 16:48:04",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-11-20 16:48:36",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-11-20 16:50:15",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-11-20 16:50:22",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-11-20 16:52:15",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-11-20 17:02:13",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-11-20 17:05:42",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-11-20 17:05:43",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-11-20 17:05:43",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-11-20 17:05:43",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-11-20 17:41:31",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-11-20 17:45:33",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-11-20 19:48:22",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-11-20 19:48:24",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-11-20 19:48:36",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-11-20 20:31:43",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-11-20 20:31:46",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-11-20 20:31:47",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-11-20 20:31:49",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-11-20 20:43:45",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-11-20 21:13:18",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-11-20 21:13:21",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-11-20 22:03:03",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-11-22 23:40:57",
   "saldo": 0.0,
   "tipo": "saldo"
  },
@@ -710,27 +605,7 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-11-23 07:30:00",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-23 09:15:00",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-23 09:15:01",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
   "quando": "2026-11-23 09:43:19",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-23 09:49:16",
   "saldo": 0.0,
   "tipo": "saldo"
  },
@@ -740,22 +615,22 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-11-23 10:55:01",
+  "quando": "2026-11-23 10:55:00",
   "saldo": 0.0,
   "tipo": "saldo"
  },
  {
-  "quando": "2026-11-23 10:56:20",
+  "quando": "2026-11-23 10:55:10",
   "saldo": 0.0,
   "tipo": "saldo"
  },
  {
-  "quando": "2026-11-23 10:59:35",
+  "quando": "2026-11-23 10:59:36",
   "saldo": 0.0,
   "tipo": "saldo"
  },
  {
-  "quando": "2026-11-23 10:59:35",
+  "quando": "2026-11-23 10:59:36",
   "saldo": 0.0,
   "tipo": "saldo"
  },
@@ -820,7 +695,7 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-11-23 11:13:40",
+  "quando": "2026-11-23 11:13:37",
   "saldo": 0.0,
   "tipo": "saldo"
  },
@@ -830,17 +705,17 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-11-23 12:00:14",
+  "quando": "2026-11-23 12:00:15",
   "saldo": 0.0,
   "tipo": "saldo"
  },
  {
-  "quando": "2026-11-23 12:08:18",
+  "quando": "2026-11-23 12:08:19",
   "saldo": 0.0,
   "tipo": "saldo"
  },
  {
-  "quando": "2026-11-23 12:08:20",
+  "quando": "2026-11-23 12:08:19",
   "saldo": 0.0,
   "tipo": "saldo"
  },
@@ -855,37 +730,127 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-11-23 15:00:01",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
   "quando": "2026-11-23 15:33:16",
   "saldo": 0.0,
   "tipo": "saldo"
  },
  {
-  "quando": "2026-11-23 15:43:52",
+  "quando": "2026-11-23 16:00:50",
   "saldo": 0.0,
   "tipo": "saldo"
  },
  {
-  "quando": "2026-11-23 15:43:53",
+  "quando": "2026-11-23 16:00:51",
   "saldo": 0.0,
   "tipo": "saldo"
  },
  {
-  "quando": "2026-11-23 15:43:55",
+  "quando": "2026-11-23 16:00:52",
   "saldo": 0.0,
   "tipo": "saldo"
  },
  {
-  "quando": "2026-11-24 01:00:30",
+  "quando": "2026-11-23 16:00:53",
   "saldo": 0.0,
   "tipo": "saldo"
  },
  {
-  "quando": "2026-11-24 01:00:30",
+  "quando": "2026-11-23 16:01:02",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-11-23 16:01:03",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-11-23 16:01:04",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-11-23 16:01:05",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-11-23 17:10:15",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-11-23 17:10:15",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-11-23 17:55:10",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-11-23 17:55:10",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-11-23 21:57:36",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-11-24 01:02:08",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-11-24 01:02:08",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-11-24 01:41:56",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-11-24 01:41:56",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-11-24 01:41:56",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-11-24 01:41:56",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-11-24 01:41:56",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-11-24 01:41:57",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-11-24 01:41:57",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-11-24 01:41:57",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-11-24 01:55:03",
   "saldo": 0.0,
   "tipo": "saldo"
  },
@@ -920,46 +885,6 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-11-24 16:36:00",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-24 16:36:00",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-24 16:36:00",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-24 16:36:00",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-24 16:36:01",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-24 16:36:01",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-24 16:36:01",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-24 16:36:01",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
   "quando": "2026-11-24 16:36:01",
   "saldo": 0.0,
   "tipo": "saldo"
@@ -985,16 +910,6 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-11-24 16:36:02",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-24 16:36:02",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
   "quando": "2026-11-24 16:36:03",
   "saldo": 0.0,
   "tipo": "saldo"
@@ -1036,6 +951,56 @@
  },
  {
   "quando": "2026-11-24 16:36:03",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-11-24 16:36:03",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-11-24 16:36:03",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-11-24 16:36:03",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-11-24 16:36:04",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-11-24 16:36:04",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-11-24 16:36:04",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-11-24 16:36:04",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-11-24 16:36:06",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-11-24 16:36:06",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-11-24 16:36:06",
   "saldo": 0.0,
   "tipo": "saldo"
  },
@@ -1050,22 +1015,22 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-11-24 23:45:00",
+  "quando": "2026-11-24 23:45:01",
   "saldo": 0.0,
   "tipo": "saldo"
  },
  {
-  "quando": "2026-11-24 23:45:00",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-24 23:53:01",
+  "quando": "2026-11-24 23:45:01",
   "saldo": 0.0,
   "tipo": "saldo"
  },
  {
   "quando": "2026-11-24 23:53:01",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-11-24 23:53:02",
   "saldo": 0.0,
   "tipo": "saldo"
  },
@@ -1080,22 +1045,7 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-11-25 07:29:22",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
   "quando": "2026-11-25 07:40:18",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-25 07:40:18",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-25 10:34:27",
   "saldo": 0.0,
   "tipo": "saldo"
  },
@@ -1115,37 +1065,12 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-11-25 14:04:29",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-25 14:04:29",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
   "quando": "2026-11-25 15:09:30",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-25 15:09:30",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-25 15:09:36",
   "saldo": 0.0,
   "tipo": "saldo"
  },
  {
   "quando": "2026-11-25 15:09:37",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-25 15:09:51",
   "saldo": 0.0,
   "tipo": "saldo"
  },
@@ -1160,17 +1085,7 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-11-25 15:20:02",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
   "quando": "2026-11-25 15:20:18",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-25 15:20:32",
   "saldo": 0.0,
   "tipo": "saldo"
  },
@@ -1185,67 +1100,7 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-11-25 15:23:39",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-25 15:23:43",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
   "quando": "2026-11-25 15:27:09",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-25 15:28:31",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-25 15:50:00",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-25 15:50:00",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-25 15:50:00",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-25 15:50:00",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-25 15:50:00",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-25 15:50:00",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-25 15:50:00",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-25 15:50:00",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-25 15:50:00",
   "saldo": 0.0,
   "tipo": "saldo"
  },
@@ -1305,11 +1160,6 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-11-25 16:59:07",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
   "quando": "2026-11-25 16:59:08",
   "saldo": 0.0,
   "tipo": "saldo"
@@ -1321,11 +1171,6 @@
  },
  {
   "quando": "2026-11-25 17:16:29",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-25 18:25:17",
   "saldo": 0.0,
   "tipo": "saldo"
  },
@@ -1345,21 +1190,6 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-11-25 18:58:22",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-25 18:58:22",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-25 18:59:36",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
   "quando": "2026-11-25 18:59:36",
   "saldo": 0.0,
   "tipo": "saldo"
@@ -1370,37 +1200,12 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-11-25 19:00:07",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
   "quando": "2026-11-25 19:00:08",
   "saldo": 0.0,
   "tipo": "saldo"
  },
  {
   "quando": "2026-11-25 19:00:08",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-25 19:00:08",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-25 19:00:08",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-25 19:00:12",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-25 19:00:12",
   "saldo": 0.0,
   "tipo": "saldo"
  },
@@ -1420,26 +1225,6 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-11-25 19:00:23",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-25 19:02:13",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-25 19:02:13",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-25 19:02:13",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
   "quando": "2026-11-25 19:02:13",
   "saldo": 0.0,
   "tipo": "saldo"
@@ -1465,16 +1250,6 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-11-25 19:05:19",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-25 19:05:19",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
   "quando": "2026-11-25 19:05:24",
   "saldo": 0.0,
   "tipo": "saldo"
@@ -1486,31 +1261,6 @@
  },
  {
   "quando": "2026-11-25 19:05:24",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-25 19:05:24",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-25 19:05:24",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-25 19:05:24",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-25 19:06:49",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-25 19:06:49",
   "saldo": 0.0,
   "tipo": "saldo"
  },
@@ -1526,11 +1276,6 @@
  },
  {
   "quando": "2026-11-25 19:06:51",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-25 19:09:48",
   "saldo": 0.0,
   "tipo": "saldo"
  },
@@ -1580,187 +1325,7 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-11-26 04:34:30",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-26 04:34:30",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-26 08:16:02",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-26 08:16:02",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-26 12:24:00",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-26 14:08:11",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
   "quando": "2026-11-26 15:19:02",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-26 15:50:01",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-26 15:50:01",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-26 15:50:01",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-26 15:50:01",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-26 15:50:01",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-26 15:50:01",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-26 15:50:01",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-26 15:50:01",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-26 15:50:01",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-26 15:50:01",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-26 15:50:01",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-26 15:50:01",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-26 15:50:02",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-26 15:50:02",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-26 15:50:02",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-26 15:50:02",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-26 15:50:02",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-26 15:50:02",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-26 15:50:02",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-26 15:50:02",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-26 15:50:02",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-26 15:50:03",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-26 15:50:04",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-26 15:50:04",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-26 15:50:05",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-26 15:50:06",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-26 15:50:06",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-26 15:50:07",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-26 18:00:00",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-26 18:00:00",
   "saldo": 0.0,
   "tipo": "saldo"
  },
@@ -1790,37 +1355,12 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-11-27 03:25:04",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-27 03:25:04",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-27 04:05:31",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-27 04:05:31",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
   "quando": "2026-11-27 04:05:32",
   "saldo": 0.0,
   "tipo": "saldo"
  },
  {
   "quando": "2026-11-27 04:05:32",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-27 07:30:01",
   "saldo": 0.0,
   "tipo": "saldo"
  },
@@ -1830,16 +1370,6 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-11-27 07:37:14",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-27 07:37:14",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
   "quando": "2026-11-27 07:37:15",
   "saldo": 0.0,
   "tipo": "saldo"
@@ -1851,26 +1381,11 @@
  },
  {
   "quando": "2026-11-27 16:12:55",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-27 16:12:55",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-27 16:36:10",
   "saldo": 0.0,
   "tipo": "saldo"
  },
  {
   "quando": "2026-11-27 16:36:11",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-27 16:51:22",
   "saldo": 0.0,
   "tipo": "saldo"
  },
@@ -1881,16 +1396,6 @@
  },
  {
   "quando": "2026-11-30 07:30:39",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-30 07:30:39",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-30 07:40:54",
   "saldo": 0.0,
   "tipo": "saldo"
  },
@@ -1915,26 +1420,6 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-11-30 07:40:59",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-30 07:40:59",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-30 07:40:59",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-30 08:09:52",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
   "quando": "2026-11-30 08:09:53",
   "saldo": 0.0,
   "tipo": "saldo"
@@ -1945,26 +1430,6 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-11-30 12:05:01",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-30 13:22:16",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-30 13:22:16",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-30 13:22:17",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
   "quando": "2026-11-30 13:22:17",
   "saldo": 0.0,
   "tipo": "saldo"
@@ -1991,26 +1456,6 @@
  },
  {
   "quando": "2026-11-30 14:45:00",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-30 14:45:00",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-30 14:45:00",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-30 14:45:00",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-30 15:30:07",
   "saldo": 0.0,
   "tipo": "saldo"
  },
@@ -2025,42 +1470,17 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-11-30 16:56:47",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
   "quando": "2026-11-30 19:51:32",
   "saldo": 0.0,
   "tipo": "saldo"
  },
  {
   "quando": "2026-11-30 19:51:32",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-30 19:51:32",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-30 19:51:32",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-11-30 23:53:00",
   "saldo": 0.0,
   "tipo": "saldo"
  },
  {
   "quando": "2026-11-30 23:53:01",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-01 01:06:56",
   "saldo": 0.0,
   "tipo": "saldo"
  },
@@ -2075,22 +1495,7 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-12-01 01:06:58",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
   "quando": "2026-12-01 01:07:00",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-01 01:07:00",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-01 02:09:06",
   "saldo": 0.0,
   "tipo": "saldo"
  },
@@ -2100,17 +1505,7 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-12-01 05:46:41",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
   "quando": "2026-12-01 05:46:42",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-01 10:54:10",
   "saldo": 0.0,
   "tipo": "saldo"
  },
@@ -2125,22 +1520,7 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-12-01 12:00:00",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
   "quando": "2026-12-01 12:05:01",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-01 12:05:01",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-01 15:40:00",
   "saldo": 0.0,
   "tipo": "saldo"
  },
@@ -2150,32 +1530,12 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-12-01 15:50:00",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
   "quando": "2026-12-01 15:50:01",
   "saldo": 0.0,
   "tipo": "saldo"
  },
  {
   "quando": "2026-12-01 15:50:01",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-01 15:50:01",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-01 15:50:02",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-01 15:50:02",
   "saldo": 0.0,
   "tipo": "saldo"
  },
@@ -2190,16 +1550,6 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-12-01 15:50:03",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-01 15:50:04",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
   "quando": "2026-12-01 15:50:04",
   "saldo": 0.0,
   "tipo": "saldo"
@@ -2211,21 +1561,6 @@
  },
  {
   "quando": "2026-12-01 15:50:05",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-01 15:50:05",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-01 15:50:05",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-01 15:50:06",
   "saldo": 0.0,
   "tipo": "saldo"
  },
@@ -2245,27 +1580,7 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-12-01 15:50:07",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
   "quando": "2026-12-01 15:50:08",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-01 15:50:08",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-01 15:50:08",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-01 15:50:09",
   "saldo": 0.0,
   "tipo": "saldo"
  },
@@ -2285,21 +1600,6 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-12-01 15:50:10",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-01 15:50:10",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-01 15:50:11",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
   "quando": "2026-12-01 15:50:11",
   "saldo": 0.0,
   "tipo": "saldo"
@@ -2311,21 +1611,6 @@
  },
  {
   "quando": "2026-12-01 15:50:12",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-01 15:50:12",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-01 15:50:12",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-01 15:50:13",
   "saldo": 0.0,
   "tipo": "saldo"
  },
@@ -2345,21 +1630,6 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-12-01 15:50:14",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-01 15:50:15",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-01 15:50:15",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
   "quando": "2026-12-01 15:50:15",
   "saldo": 0.0,
   "tipo": "saldo"
@@ -2375,22 +1645,7 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-12-01 15:50:16",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
   "quando": "2026-12-01 15:50:17",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-01 15:50:17",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-01 16:00:58",
   "saldo": 0.0,
   "tipo": "saldo"
  },
@@ -2400,27 +1655,12 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-12-01 16:08:42",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-01 16:08:42",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
   "quando": "2026-12-01 16:08:43",
   "saldo": 0.0,
   "tipo": "saldo"
  },
  {
   "quando": "2026-12-01 16:08:43",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-01 17:09:31",
   "saldo": 0.0,
   "tipo": "saldo"
  },
@@ -2435,22 +1675,7 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-12-01 23:53:01",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-02 04:11:56",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
   "quando": "2026-12-02 04:11:57",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-02 06:16:29",
   "saldo": 0.0,
   "tipo": "saldo"
  },
@@ -2465,16 +1690,6 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-12-02 06:32:08",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-02 06:44:32",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
   "quando": "2026-12-02 06:44:33",
   "saldo": 0.0,
   "tipo": "saldo"
@@ -2485,32 +1700,12 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-12-02 07:25:12",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-02 07:53:48",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
   "quando": "2026-12-02 07:53:48",
   "saldo": 0.0,
   "tipo": "saldo"
  },
  {
   "quando": "2026-12-02 10:28:36",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-02 10:28:36",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-02 10:28:39",
   "saldo": 0.0,
   "tipo": "saldo"
  },
@@ -2521,21 +1716,6 @@
  },
  {
   "quando": "2026-12-02 12:00:01",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-02 12:00:01",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-02 19:44:35",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-02 19:44:35",
   "saldo": 0.0,
   "tipo": "saldo"
  },
@@ -2555,16 +1735,6 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-12-03 07:04:13",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-03 07:04:13",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
   "quando": "2026-12-03 07:04:14",
   "saldo": 0.0,
   "tipo": "saldo"
@@ -2580,32 +1750,12 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-12-03 07:29:20",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-03 07:30:00",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
   "quando": "2026-12-03 07:30:01",
   "saldo": 0.0,
   "tipo": "saldo"
  },
  {
   "quando": "2026-12-03 07:30:01",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-03 07:30:01",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-03 08:20:29",
   "saldo": 0.0,
   "tipo": "saldo"
  },
@@ -2616,16 +1766,6 @@
  },
  {
   "quando": "2026-12-03 08:43:17",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-03 08:43:17",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-03 12:41:51",
   "saldo": 0.0,
   "tipo": "saldo"
  },
@@ -2641,11 +1781,6 @@
  },
  {
   "quando": "2026-12-03 15:17:58",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-03 15:20:06",
   "saldo": 0.0,
   "tipo": "saldo"
  },
@@ -2805,136 +1940,6 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-12-03 20:37:28",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-03 20:37:28",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-04 06:21:06",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-04 09:00:01",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-04 14:45:01",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-04 14:45:01",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-04 14:45:01",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-04 14:45:02",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-04 14:45:02",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-04 14:45:02",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-04 14:45:02",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-04 14:45:02",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-04 14:45:02",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-04 14:45:02",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-04 14:45:02",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-04 14:45:02",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-04 14:45:03",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-04 14:45:03",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-04 14:45:03",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-04 14:45:03",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-04 14:45:03",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-04 14:45:03",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-04 14:45:03",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-04 14:45:04",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-04 14:45:04",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-04 15:38:21",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
   "quando": "2026-12-04 15:50:58",
   "saldo": 0.0,
   "tipo": "saldo"
@@ -2946,11 +1951,6 @@
  },
  {
   "quando": "2026-12-04 17:04:41",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-07 01:53:46",
   "saldo": 0.0,
   "tipo": "saldo"
  },
@@ -2975,27 +1975,12 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-12-07 02:57:34",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
   "quando": "2026-12-07 02:57:35",
   "saldo": 0.0,
   "tipo": "saldo"
  },
  {
   "quando": "2026-12-07 03:10:40",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-07 03:10:40",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-07 03:13:55",
   "saldo": 0.0,
   "tipo": "saldo"
  },
@@ -3010,16 +1995,6 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-12-07 05:53:16",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-07 07:40:05",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
   "quando": "2026-12-07 07:40:06",
   "saldo": 0.0,
   "tipo": "saldo"
@@ -3030,27 +2005,7 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-12-07 08:04:12",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
   "quando": "2026-12-07 09:50:08",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-07 09:50:08",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-07 10:00:57",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-07 10:00:57",
   "saldo": 0.0,
   "tipo": "saldo"
  },
@@ -3070,32 +2025,12 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-12-07 10:01:50",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-07 10:10:26",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
   "quando": "2026-12-07 10:10:26",
   "saldo": 0.0,
   "tipo": "saldo"
  },
  {
   "quando": "2026-12-07 10:12:29",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-07 10:12:29",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-07 10:15:34",
   "saldo": 0.0,
   "tipo": "saldo"
  },
@@ -3110,21 +2045,6 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-12-07 10:16:56",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-07 10:45:34",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-07 10:45:34",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
   "quando": "2026-12-07 10:45:34",
   "saldo": 0.0,
   "tipo": "saldo"
@@ -3136,16 +2056,6 @@
  },
  {
   "quando": "2026-12-07 15:31:01",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-07 15:31:01",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-07 15:36:42",
   "saldo": 0.0,
   "tipo": "saldo"
  },
@@ -3160,16 +2070,6 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-12-07 16:45:45",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-07 17:00:00",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
   "quando": "2026-12-07 17:00:00",
   "saldo": 0.0,
   "tipo": "saldo"
@@ -3185,37 +2085,12 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-12-07 17:40:52",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-07 17:40:52",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
   "quando": "2026-12-07 20:24:06",
   "saldo": 0.0,
   "tipo": "saldo"
  },
  {
   "quando": "2026-12-07 20:24:06",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-07 20:24:06",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-07 20:24:06",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-07 23:45:00",
   "saldo": 0.0,
   "tipo": "saldo"
  },
@@ -3226,21 +2101,6 @@
  },
  {
   "quando": "2026-12-07 23:45:01",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-07 23:45:01",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-08 01:42:34",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-08 01:42:34",
   "saldo": 0.0,
   "tipo": "saldo"
  },
@@ -3260,21 +2120,6 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-12-08 04:09:15",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-08 04:46:47",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-08 04:46:47",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
   "quando": "2026-12-08 04:46:47",
   "saldo": 0.0,
   "tipo": "saldo"
@@ -3286,16 +2131,6 @@
  },
  {
   "quando": "2026-12-08 08:30:04",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-08 08:30:04",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-08 09:44:48",
   "saldo": 0.0,
   "tipo": "saldo"
  },
@@ -3315,27 +2150,7 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-12-08 09:49:29",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-08 09:49:29",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
   "quando": "2026-12-08 12:00:01",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-08 12:00:01",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-08 12:05:00",
   "saldo": 0.0,
   "tipo": "saldo"
  },
@@ -3355,21 +2170,6 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-12-08 12:30:04",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-08 12:30:04",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-08 15:22:11",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
   "quando": "2026-12-08 15:22:11",
   "saldo": 0.0,
   "tipo": "saldo"
@@ -3385,42 +2185,7 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-12-08 16:03:06",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-08 16:03:06",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
   "quando": "2026-12-08 16:27:58",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-08 16:27:58",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-08 16:36:18",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-08 16:36:18",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-08 16:36:18",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-08 16:36:18",
   "saldo": 0.0,
   "tipo": "saldo"
  },
@@ -3450,47 +2215,17 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-12-08 16:41:40",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-08 17:36:22",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-08 18:00:00",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
   "quando": "2026-12-08 18:00:00",
   "saldo": 0.0,
   "tipo": "saldo"
  },
  {
   "quando": "2026-12-08 22:05:03",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-08 22:05:03",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-09 01:05:38",
   "saldo": 0.0,
   "tipo": "saldo"
  },
  {
   "quando": "2026-12-09 01:05:39",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-09 02:47:02",
   "saldo": 0.0,
   "tipo": "saldo"
  },
@@ -3510,37 +2245,12 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-12-09 03:07:56",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-09 03:07:56",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-09 05:07:37",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
   "quando": "2026-12-09 05:07:38",
   "saldo": 0.0,
   "tipo": "saldo"
  },
  {
   "quando": "2026-12-09 05:07:39",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-09 05:07:39",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-09 05:10:21",
   "saldo": 0.0,
   "tipo": "saldo"
  },
@@ -3560,17 +2270,7 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-12-09 05:15:22",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
   "quando": "2026-12-09 05:15:23",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-09 05:57:13",
   "saldo": 0.0,
   "tipo": "saldo"
  },
@@ -3585,41 +2285,11 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-12-09 06:10:57",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-09 06:11:05",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
   "quando": "2026-12-09 07:05:10",
   "saldo": 0.0,
   "tipo": "saldo"
  },
  {
-  "quando": "2026-12-09 07:15:00",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-09 07:39:35",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-09 10:03:00",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-09 10:03:00",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
   "quando": "2026-12-09 10:03:00",
   "saldo": 0.0,
   "tipo": "saldo"
@@ -3635,37 +2305,12 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-12-09 11:13:45",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
   "quando": "2026-12-09 11:55:01",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-09 11:55:01",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-09 12:00:00",
   "saldo": 0.0,
   "tipo": "saldo"
  },
  {
   "quando": "2026-12-09 12:00:01",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-09 17:08:12",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-09 17:08:12",
   "saldo": 0.0,
   "tipo": "saldo"
  },
@@ -3685,32 +2330,12 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-12-09 18:18:31",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-09 20:08:01",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
   "quando": "2026-12-09 20:08:01",
   "saldo": 0.0,
   "tipo": "saldo"
  },
  {
   "quando": "2026-12-09 20:11:00",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-09 20:11:00",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-09 20:58:18",
   "saldo": 0.0,
   "tipo": "saldo"
  },
@@ -3735,11 +2360,6 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-12-09 21:05:28",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
   "quando": "2026-12-09 21:05:29",
   "saldo": 0.0,
   "tipo": "saldo"
@@ -3755,16 +2375,6 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-12-09 21:18:17",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-09 21:34:35",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
   "quando": "2026-12-09 22:04:06",
   "saldo": 0.0,
   "tipo": "saldo"
@@ -3791,16 +2401,6 @@
  },
  {
   "quando": "2026-12-09 22:04:06",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-09 22:15:53",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-09 22:15:53",
   "saldo": 0.0,
   "tipo": "saldo"
  },
@@ -3845,22 +2445,7 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-12-10 01:20:35",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-10 02:09:15",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
   "quando": "2026-12-10 02:09:16",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-10 02:14:06",
   "saldo": 0.0,
   "tipo": "saldo"
  },
@@ -3875,11 +2460,6 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-12-10 03:13:07",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
   "quando": "2026-12-10 03:13:08",
   "saldo": 0.0,
   "tipo": "saldo"
@@ -3890,27 +2470,7 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-12-10 03:40:42",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
   "quando": "2026-12-10 06:47:04",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-10 06:47:04",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-10 06:50:41",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-10 06:50:41",
   "saldo": 0.0,
   "tipo": "saldo"
  },
@@ -3930,22 +2490,7 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-12-10 06:51:17",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
   "quando": "2026-12-10 07:42:54",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-10 07:42:54",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-10 08:13:31",
   "saldo": 0.0,
   "tipo": "saldo"
  },
@@ -3960,32 +2505,12 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-12-10 08:47:12",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-10 09:21:26",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
   "quando": "2026-12-10 09:21:26",
   "saldo": 0.0,
   "tipo": "saldo"
  },
  {
   "quando": "2026-12-10 10:08:28",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-10 10:08:28",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-10 10:31:07",
   "saldo": 0.0,
   "tipo": "saldo"
  },
@@ -4070,21 +2595,6 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-12-10 16:39:15",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-10 16:39:21",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-10 16:39:21",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
   "quando": "2026-12-10 16:39:21",
   "saldo": 0.0,
   "tipo": "saldo"
@@ -4120,32 +2630,12 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-12-10 17:05:28",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-10 18:00:00",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
   "quando": "2026-12-10 18:00:00",
   "saldo": 0.0,
   "tipo": "saldo"
  },
  {
   "quando": "2026-12-10 21:40:41",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-10 21:40:41",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-10 23:14:20",
   "saldo": 0.0,
   "tipo": "saldo"
  },
@@ -4230,11 +2720,6 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-12-11 04:07:09",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
   "quando": "2026-12-11 04:07:10",
   "saldo": 0.0,
   "tipo": "saldo"
@@ -4250,37 +2735,12 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-12-11 08:42:41",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-11 08:42:41",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-11 08:45:51",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-11 08:45:51",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
   "quando": "2026-12-11 08:45:52",
   "saldo": 0.0,
   "tipo": "saldo"
  },
  {
   "quando": "2026-12-11 08:45:52",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-11 08:46:01",
   "saldo": 0.0,
   "tipo": "saldo"
  },
@@ -4300,27 +2760,7 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-12-11 09:38:37",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-11 09:40:53",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
   "quando": "2026-12-11 09:46:52",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-11 09:46:52",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-11 09:58:45",
   "saldo": 0.0,
   "tipo": "saldo"
  },
@@ -4331,21 +2771,6 @@
  },
  {
   "quando": "2026-12-11 10:00:19",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-11 10:00:19",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-11 11:03:54",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-11 11:03:54",
   "saldo": 0.0,
   "tipo": "saldo"
  },
@@ -4425,57 +2850,22 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-12-11 12:26:22",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-11 15:58:08",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
   "quando": "2026-12-11 15:58:09",
   "saldo": 0.0,
   "tipo": "saldo"
  },
  {
-  "quando": "2026-12-11 18:30:11",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
   "quando": "2026-12-14 03:17:46",
   "saldo": 0.0,
   "tipo": "saldo"
  },
  {
   "quando": "2026-12-14 03:17:46",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-14 03:17:46",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-14 03:17:46",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-14 03:49:50",
   "saldo": 0.0,
   "tipo": "saldo"
  },
  {
   "quando": "2026-12-14 03:49:51",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-14 05:35:40",
   "saldo": 0.0,
   "tipo": "saldo"
  },
@@ -4490,32 +2880,12 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-12-14 09:03:15",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-14 09:25:27",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
   "quando": "2026-12-14 09:25:28",
   "saldo": 0.0,
   "tipo": "saldo"
  },
  {
-  "quando": "2026-12-14 09:31:10",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
   "quando": "2026-12-14 09:31:11",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-14 11:55:00",
   "saldo": 0.0,
   "tipo": "saldo"
  },
@@ -4530,16 +2900,6 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-12-14 12:15:59",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-14 12:19:01",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
   "quando": "2026-12-14 12:19:01",
   "saldo": 0.0,
   "tipo": "saldo"
@@ -4551,21 +2911,6 @@
  },
  {
   "quando": "2026-12-14 14:12:37",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-14 14:12:37",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-14 14:12:37",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-14 14:49:42",
   "saldo": 0.0,
   "tipo": "saldo"
  },
@@ -4580,27 +2925,7 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-12-14 15:20:11",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-14 18:46:54",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
   "quando": "2026-12-15 02:29:05",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-15 02:29:05",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-15 09:46:02",
   "saldo": 0.0,
   "tipo": "saldo"
  },
@@ -4615,16 +2940,6 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-12-15 15:00:00",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-15 15:44:15",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
   "quando": "2026-12-15 15:44:16",
   "saldo": 0.0,
   "tipo": "saldo"
@@ -4635,42 +2950,12 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-12-15 15:45:04",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-15 16:30:01",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-15 16:30:04",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
   "quando": "2026-12-15 17:14:00",
   "saldo": 0.0,
   "tipo": "saldo"
  },
  {
-  "quando": "2026-12-15 23:00:00",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 01:16:15",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
   "quando": "2026-12-16 02:31:21",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 02:41:12",
   "saldo": 0.0,
   "tipo": "saldo"
  },
@@ -4715,16 +3000,6 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-12-16 03:46:56",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 04:59:28",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
   "quando": "2026-12-16 04:59:28",
   "saldo": 0.0,
   "tipo": "saldo"
@@ -4740,32 +3015,12 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-12-16 09:24:33",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 10:02:04",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
   "quando": "2026-12-16 10:02:04",
   "saldo": 0.0,
   "tipo": "saldo"
  },
  {
   "quando": "2026-12-16 10:40:37",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 10:40:37",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 11:06:13",
   "saldo": 0.0,
   "tipo": "saldo"
  },
@@ -4780,212 +3035,12 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-12-16 15:50:03",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
   "quando": "2026-12-16 15:52:26",
   "saldo": 0.0,
   "tipo": "saldo"
  },
  {
-  "quando": "2026-12-16 16:34:14",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 16:34:15",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 16:37:14",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 16:37:14",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 16:37:14",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 16:37:15",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 16:37:15",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 16:37:17",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 16:41:14",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 16:41:15",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 16:43:45",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 16:43:45",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 16:44:11",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 16:44:11",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 16:44:40",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 16:44:40",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 16:52:50",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 16:52:50",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 17:05:36",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 17:05:36",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 17:08:45",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 17:08:45",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 17:10:14",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 17:10:14",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 17:18:15",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 17:18:15",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 17:25:13",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 17:25:15",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 17:25:15",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 17:25:15",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 17:30:51",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 17:30:51",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 17:33:15",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 17:33:15",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
   "quando": "2026-12-16 17:58:35",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 17:59:45",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 17:59:45",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 18:00:45",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 18:00:45",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 18:06:11",
   "saldo": 0.0,
   "tipo": "saldo"
  },
@@ -4996,341 +3051,6 @@
  },
  {
   "quando": "2026-12-16 18:13:58",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 18:43:14",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 18:43:14",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 18:44:23",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 18:44:23",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 18:47:47",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 18:47:47",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 18:47:47",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 18:47:48",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 19:05:03",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 19:05:03",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 19:06:21",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 19:06:21",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 19:30:48",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 19:30:48",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 19:30:48",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 19:30:48",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 19:43:03",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 19:43:21",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 19:43:21",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 19:43:21",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 19:45:48",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 19:45:48",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 19:45:48",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 19:45:48",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 19:50:10",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 19:50:10",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 19:53:19",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 19:53:19",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 20:40:05",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 20:40:05",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 20:40:05",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 20:40:05",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 20:40:23",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 20:40:23",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 20:45:21",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 20:45:21",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 20:47:27",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 20:47:27",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 20:57:02",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 20:57:02",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 20:58:21",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 20:58:21",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 21:02:21",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 21:02:21",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 21:09:01",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 21:09:01",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 21:10:36",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 21:10:36",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 21:21:39",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 22:07:17",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 22:07:17",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 22:16:28",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 22:16:28",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 22:32:23",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 22:32:23",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 22:34:58",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 22:34:58",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 22:48:57",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 22:48:57",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 22:50:09",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 22:50:09",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 22:54:53",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 22:54:53",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 22:59:51",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 23:00:00",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 23:00:00",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-16 23:00:00",
   "saldo": 0.0,
   "tipo": "saldo"
  },
@@ -5390,16 +3110,6 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-12-17 02:56:17",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 02:56:17",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
   "quando": "2026-12-17 02:57:56",
   "saldo": 0.0,
   "tipo": "saldo"
@@ -5430,22 +3140,7 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-12-17 03:06:14",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
   "quando": "2026-12-17 03:06:17",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 03:06:17",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 04:15:59",
   "saldo": 0.0,
   "tipo": "saldo"
  },
@@ -5485,17 +3180,7 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-12-17 11:48:16",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
   "quando": "2026-12-17 11:48:17",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 15:10:49",
   "saldo": 0.0,
   "tipo": "saldo"
  },
@@ -5510,1057 +3195,12 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-12-17 15:16:00",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
   "quando": "2026-12-17 16:04:53",
   "saldo": 0.0,
   "tipo": "saldo"
  },
  {
-  "quando": "2026-12-17 16:04:53",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 16:30:04",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 16:30:46",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 16:42:37",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 16:42:37",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 16:42:37",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 16:42:37",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 16:42:54",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 16:42:57",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 16:43:39",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 16:43:39",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 16:44:38",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 16:45:16",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 16:45:27",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 16:45:34",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 16:45:35",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 16:46:10",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 16:46:10",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 16:46:43",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 16:46:44",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 16:46:51",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 16:47:00",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 16:47:00",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 16:47:30",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 16:47:31",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 16:47:31",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 16:47:41",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 16:47:41",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 16:48:18",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 16:48:18",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 16:49:02",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 16:49:59",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 16:51:22",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 16:55:37",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 16:58:33",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 16:58:41",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:04:50",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:04:52",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:04:59",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:04:59",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:05:01",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:05:06",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:05:10",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:05:23",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:05:24",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:05:24",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:05:24",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:05:24",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:05:24",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:05:28",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:05:29",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:05:29",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:05:32",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:05:36",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:05:37",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:05:49",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:05:53",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:05:54",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:06:03",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:06:03",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:06:12",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:06:18",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:06:45",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:06:47",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:06:47",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:06:58",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:06:59",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:07:00",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:07:12",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:07:22",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:07:22",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:07:29",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:07:29",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:07:43",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:07:51",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:07:57",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:08:43",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:08:55",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:09:04",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:09:34",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:09:41",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:09:41",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:09:43",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:09:43",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:09:45",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:09:45",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:09:46",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:10:06",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:10:06",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:10:18",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:11:00",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:11:00",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:11:02",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:11:27",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:11:31",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:11:42",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:11:43",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:11:44",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:11:44",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:12:08",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:12:16",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:12:16",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:12:21",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:12:21",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:12:39",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:13:15",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:13:15",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:13:17",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:13:35",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:13:35",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:14:14",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:14:14",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:14:14",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:14:14",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:14:14",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:14:14",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:14:14",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:14:14",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:14:14",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:14:14",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:14:14",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:14:14",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:14:14",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:14:14",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:14:14",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:14:14",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:14:15",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:14:15",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:14:15",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:14:15",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:14:15",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:14:15",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:14:18",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:14:20",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:14:30",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:14:30",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:14:35",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:14:39",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:14:46",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:14:51",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:14:52",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:15:19",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:15:20",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:15:41",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:15:42",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:16:00",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:16:03",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:16:03",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:16:03",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:16:09",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:16:19",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:16:19",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:16:21",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:16:29",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:16:38",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:16:46",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:16:46",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:17:27",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:17:27",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:17:27",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:17:27",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:17:27",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:17:27",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:17:27",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:17:27",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:17:27",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:17:28",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:17:28",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:17:28",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:17:32",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:17:32",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:17:32",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:17:32",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:17:48",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:17:56",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:18:03",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:18:07",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:18:32",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:18:32",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:18:38",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:18:50",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:18:50",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:19:12",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:19:53",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:20:03",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:20:03",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:20:23",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:20:23",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:20:35",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:20:35",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:20:36",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:20:59",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:21:00",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:21:22",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:21:35",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:21:56",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:21:56",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:21:56",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:21:56",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:21:56",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:21:56",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:21:56",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:21:56",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:21:56",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 17:21:56",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 18:21:42",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
   "quando": "2026-12-17 19:00:50",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 19:00:50",
-  "saldo": 0.0,
-  "tipo": "saldo"
- },
- {
-  "quando": "2026-12-17 19:17:47",
   "saldo": 0.0,
   "tipo": "saldo"
  },
@@ -6595,8 +3235,8 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-12-17 20:29:33",
-  "saldo": 1236.08,
+  "quando": "2026-12-17 20:40:01",
+  "saldo": 1625.34,
   "tipo": "patrimonio"
  }
 ]

@@ -3,39 +3,39 @@
   "robo": "robo_x1",
   "nome": "XPrime001",
   "magic": null,
-  "status": "ativo",
-  "resultado": 21.01,
-  "fechadas": 95,
-  "hoje": -5.79,
-  "ganhos": 33,
+  "status": "parado",
+  "resultado": 0,
+  "fechadas": 0,
+  "hoje": 0,
+  "ganhos": 0,
   "abertas": 0,
   "flutuante": 0,
-  "ultima": "2026-12-17 03:06:17"
+  "ultima": null
  },
  {
   "robo": "robo_x2",
   "nome": "XPrime002",
   "magic": null,
-  "status": "ativo",
-  "resultado": 3.11,
-  "fechadas": 49,
+  "status": "parado",
+  "resultado": 0,
+  "fechadas": 0,
   "hoje": 0,
-  "ganhos": 21,
+  "ganhos": 0,
   "abertas": 0,
   "flutuante": 0,
-  "ultima": "2026-12-11 09:38:37"
+  "ultima": null
  },
  {
   "robo": "robo_x3",
   "nome": "XPrime003",
   "magic": null,
-  "status": "ativo",
-  "resultado": -17.42,
-  "fechadas": 41,
-  "hoje": 3.9,
-  "ganhos": 23,
+  "status": "parado",
+  "resultado": 0,
+  "fechadas": 0,
+  "hoje": 0,
+  "ganhos": 0,
   "abertas": 0,
   "flutuante": 0,
-  "ultima": "2026-12-17 15:16:00"
+  "ultima": null
  }
 ]
