@@ -400,15 +400,14 @@ button:focus-visible,.tag:focus-visible,.sala:focus-visible{outline:2px solid va
 <div class="wrap">
   <header class="barra">
     <div class="marca">
-      <svg class="logo" viewBox="0 0 540 120" role="img" aria-label="XPrime Quant">
+      <svg class="logo" viewBox="0 0 590 120" role="img" aria-label="XPrime Quant">
         <g transform="translate(8,10)">
           <line class="neutro" x1="20" y1="20" x2="80" y2="80" stroke-width="15" stroke-linecap="square"/>
           <line class="vazado" x1="20" y1="80" x2="66" y2="34" stroke-width="27" stroke-linecap="butt"/>
           <line x1="20" y1="80" x2="64" y2="36" stroke="#FFB35C" stroke-width="15" stroke-linecap="square"/>
           <polygon points="56,14 86,14 86,44" fill="#FFB35C"/>
         </g>
-        <text class="nome" x="128" y="76" font-family="Sora, 'Segoe UI', Arial, sans-serif" font-weight="700" font-size="62" letter-spacing="2"><tspan fill="#FFB35C">X</tspan>PRIME</text>
-        <text class="sub" x="132" y="104" font-family="'IBM Plex Mono', Consolas, monospace" font-weight="500" font-size="17" letter-spacing="19">QUANT</text>
+        <text class="nome" x="128" y="76" font-family="Sora, 'Segoe UI', Arial, sans-serif" font-weight="700" font-size="62" letter-spacing="0"><tspan fill="#FFB35C">X</tspan>Prime<tspan font-family="'Instrument Serif', Georgia, serif" font-style="italic" font-weight="400" font-size="68" fill="#FFB35C" dx="14">Quant</tspan></text>
       </svg>
       <span class="sufixo">· carteira</span>
     </div>
@@ -469,7 +468,7 @@ button:focus-visible,.tag:focus-visible,.sala:focus-visible{outline:2px solid va
       <h2>A sede da XPrime em <em>3D</em></h2>
       <p class="note" style="margin-top:4px">As duas carteiras com os robôs e o supervisor, a Sala de Mineração e o resto da empresa. O telão da XForex01 mostra o resultado do dia da conta real.</p>
     </div>
-    <iframe class="sede3d" data-src="sede.html?embed=1&v=eea1af06" title="Sede da XPrime em 3D" allow="fullscreen"></iframe>
+    <iframe class="sede3d" data-src="sede.html?embed=1&v=6d5b8086" title="Sede da XPrime em 3D" allow="fullscreen"></iframe>
     <div class="hint"><a href="sede.html" target="_blank" rel="noopener">Abrir a sede em tela cheia →</a><span>Arraste para girar, pinça ou roda para zoom, toque numa sala. Passeio e Tour guiado andam pelo corredor.</span></div>
   </section>
 
@@ -750,7 +749,7 @@ button:focus-visible,.tag:focus-visible,.sala:focus-visible{outline:2px solid va
       <h2>A sede da XPrime em <em>3D</em></h2>
       <p class="note" style="margin-top:4px">A Carteira XForex01 com os robôs e o supervisor, a Carteira XCrypto em incubação, a Sala de Mineração e o resto da empresa. O telão da XForex01 mostra o resultado do dia desta conta.</p>
     </div>
-    <iframe class="sede3d" id="sede3d" data-src="sede.html?embed=1&v=eea1af06" title="Sede da XPrime em 3D" allow="fullscreen"></iframe>
+    <iframe class="sede3d" id="sede3d" data-src="sede.html?embed=1&v=6d5b8086" title="Sede da XPrime em 3D" allow="fullscreen"></iframe>
     <div class="hint"><a href="sede.html" target="_blank" rel="noopener" id="sede-cheia">Abrir a sede em tela cheia →</a><span>Arraste para girar, pinça ou roda para zoom, toque numa sala. Passeio e Tour guiado andam pelo corredor.</span></div>
   </section>
   <nav class="subabas" id="subabas" role="tablist" aria-label="Seções da carteira" hidden>
@@ -1949,9 +1948,8 @@ if(VELHO3D&&window.THREE&&THREE.OrbitControls){
     if(brilho){g.shadowColor=A;g.shadowBlur=26}
     L(20,80,64,36,A,15,"square");g.fillStyle=A;g.beginPath();g.moveTo(ox+56*k,oy+14*k);g.lineTo(ox+86*k,oy+14*k);g.lineTo(ox+86*k,oy+44*k);g.closePath();g.fill();
     g.font="700 128px Sora, 'Segoe UI', Arial, sans-serif";g.textBaseline="alphabetic";g.fillStyle=A;g.fillText("X",270,158);
-    const wx=g.measureText("X").width;g.shadowBlur=brilho?10:0;g.shadowColor=neutro;g.fillStyle=neutro;g.fillText("PRIME",270+wx+4,158);
-    g.shadowBlur=0;g.font="500 34px 'IBM Plex Mono', Consolas, monospace";g.fillStyle=brilho?"#c9d2cd":neutro;
-    [..."QUANT"].forEach((c,i)=>g.fillText(c,276+i*69,214))},null)}
+    const wx=g.measureText("X").width;g.shadowBlur=brilho?10:0;g.shadowColor=neutro;g.fillStyle=neutro;g.fillText("Prime",270+wx+4,158);const wp=g.measureText("Prime").width;
+    g.shadowBlur=0;g.font="italic 134px 'Instrument Serif', Georgia, serif";g.fillStyle=A;g.fillText("Quant",270+wx+4+wp+22,158)},null)}
   {B(2.9,.82,.06,0,2.0,-3.62,0x0b0d0e);B(2.9,.03,.03,0,1.58,-3.58,0xffb35c,1,true);B(2.9,.03,.03,0,2.42,-3.58,0xffb35c,1,true);
    const fach=new THREE.Mesh(new THREE.PlaneGeometry(2.7,.6),new THREE.MeshBasicMaterial({map:logoTex("#EEF1EE",true),transparent:true,depthWrite:false}));
    fach.position.set(0,2.0,-3.58);S.add(fach);

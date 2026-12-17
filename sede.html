@@ -6,7 +6,7 @@
 <title>Sede XPrime</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600&family=IBM+Plex+Sans:wght@400;500&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600&family=IBM+Plex+Sans:wght@400;500&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@1&display=swap">
 <style>
 /* layout: um andar 3D no topo, depois as salas como fichas e o fluxo de uma estratégia */
 :root{
@@ -374,9 +374,8 @@ if(window.THREE){
     if(brilho){g.shadowColor=A;g.shadowBlur=26}
     L(20,80,64,36,A,15,"square");g.fillStyle=A;g.beginPath();g.moveTo(ox+56*k,oy+14*k);g.lineTo(ox+86*k,oy+14*k);g.lineTo(ox+86*k,oy+44*k);g.closePath();g.fill();
     g.font="700 128px Sora, 'Segoe UI', Arial, sans-serif";g.textBaseline="alphabetic";g.fillStyle=A;g.fillText("X",270,158);
-    const wx=g.measureText("X").width;g.shadowBlur=brilho?10:0;g.shadowColor=neutro;g.fillStyle=neutro;g.fillText("PRIME",270+wx+4,158);
-    g.shadowBlur=0;g.font="500 34px 'IBM Plex Mono', Consolas, monospace";g.fillStyle=brilho?"#c9d2cd":neutro;
-    [..."QUANT"].forEach((c,i)=>g.fillText(c,276+i*69,214))},null)}
+    const wx=g.measureText("X").width;g.shadowBlur=brilho?10:0;g.shadowColor=neutro;g.fillStyle=neutro;g.fillText("Prime",270+wx+4,158);const wp=g.measureText("Prime").width;
+    g.shadowBlur=0;g.font="italic 134px 'Instrument Serif', Georgia, serif";g.fillStyle=A;g.fillText("Quant",270+wx+4+wp+22,158)},null)}
   {B(5.6,1.35,.06,0,2.92,16.06,0x0b0d0e);B(5.6,.03,.03,0,2.23,16.1,0xffb35c,1,true);B(5.6,.03,.03,0,3.6,16.1,0xffb35c,1,true);
    const fach=new THREE.Mesh(new THREE.PlaneGeometry(5.2,1.16),new THREE.MeshBasicMaterial({map:logoTex("#EEF1EE",true),transparent:true,depthWrite:false}));
    fach.position.set(0,2.92,16.11);S.add(fach);
