@@ -94,7 +94,7 @@ html.embed .stage{margin:0;width:100vw;height:100vh;transform:none;border:0;bord
 
 <div class="wrap">
   <div class="eyebrow">Sede virtual · fundada em abril de 2026</div>
-  <h1>XPrime Trading</h1>
+  <h1>XPrime Quant</h1>
   <p class="lede">Escritório de operação com capital próprio. As carteiras operam ouro e, em breve, cripto; cada sala tem função, regras e registro. Dinheiro real só é ligado pela Presidência.</p>
   <p class="lede">Todos os integrantes da sede são agentes de IA ou robôs, cada um com nome, cargo e rotina própria; o Presidente é o único humano. Toque num personagem para ver a ficha dele.</p>
 
@@ -366,7 +366,7 @@ if(window.THREE){
     tags.push({id:r.id,el,v:new THREE.Vector3(cx,2.6,cz)});
   });
 
-  // logotipo da XPrime Trading: fachada da recepção e piso da entrada
+  // logotipo da XPrime Quant: fachada da recepção e piso da entrada
   function logoTex(neutro,brilho){return canvasTex(1080,240,g=>{const k=2.1,ox=18,oy=15,A="#FFB35C";
     const L=(x1,y1,x2,y2,c,w,cap)=>{g.beginPath();g.lineCap=cap;g.lineWidth=w*k;g.strokeStyle=c;g.moveTo(ox+x1*k,oy+y1*k);g.lineTo(ox+x2*k,oy+y2*k);g.stroke()};
     L(20,20,80,80,neutro,15,"square");
@@ -376,7 +376,7 @@ if(window.THREE){
     g.font="700 128px Sora, 'Segoe UI', Arial, sans-serif";g.textBaseline="alphabetic";g.fillStyle=A;g.fillText("X",270,158);
     const wx=g.measureText("X").width;g.shadowBlur=brilho?10:0;g.shadowColor=neutro;g.fillStyle=neutro;g.fillText("PRIME",270+wx+4,158);
     g.shadowBlur=0;g.font="500 34px 'IBM Plex Mono', Consolas, monospace";g.fillStyle=brilho?"#c9d2cd":neutro;
-    [..."TRADING"].forEach((c,i)=>g.fillText(c,276+i*46,214))},null)}
+    [..."QUANT"].forEach((c,i)=>g.fillText(c,276+i*69,214))},null)}
   {B(5.6,1.35,.06,0,2.92,16.06,0x0b0d0e);B(5.6,.03,.03,0,2.23,16.1,0xffb35c,1,true);B(5.6,.03,.03,0,3.6,16.1,0xffb35c,1,true);
    const fach=new THREE.Mesh(new THREE.PlaneGeometry(5.2,1.16),new THREE.MeshBasicMaterial({map:logoTex("#EEF1EE",true),transparent:true,depthWrite:false}));
    fach.position.set(0,2.92,16.11);S.add(fach);
