@@ -8,7 +8,7 @@
     "tipo": "conta",
     "inicio": "2026-11-12 22:27:03",
     "fim": "2026-12-18 15:00:00",
-    "dias": 35.7,
+    "dias": 35.8,
     "resultado": 137.52,
     "pct": 0.12651333946642151,
     "fechamentos": 654,
@@ -24,7 +24,7 @@
     "queda": -554.65,
     "queda_pct": -0.5082191027708547,
     "taxas": 0.0,
-    "media_dia": 3.847107358830933,
+    "media_dia": 3.8466590586862828,
     "dias_operados": 27,
     "dias_lucro": 15,
     "melhor_dia": {
