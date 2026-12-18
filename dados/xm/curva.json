@@ -3270,8 +3270,38 @@
   "tipo": "saldo"
  },
  {
-  "quando": "2026-12-18 18:21:07",
-  "saldo": 1645.41,
+  "quando": "2026-12-18 18:23:54",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-12-18 18:25:40",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-12-18 18:25:41",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-12-18 18:25:43",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-12-18 18:25:44",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-12-18 18:26:00",
+  "saldo": 0.0,
+  "tipo": "saldo"
+ },
+ {
+  "quando": "2026-12-18 18:26:00",
+  "saldo": 1642.04,
   "tipo": "patrimonio"
  }
 ]
