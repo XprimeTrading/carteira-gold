@@ -1745,10 +1745,12 @@ function fundoVivo(){  // 17/12/2026 (pedido do usuário): o total é só HFM + 
       if(S.hfm){put("fd-u-fx",usdBR(v("hfm")));if(cap("hfm")>0)sub("fd-u-fx-s",v("hfm")-cap("hfm"),cap("hfm"))}
       if(S.bybit){put("fd-u-cr",usdBR(v("bybit")));if(cap("bybit")>0)sub("fd-u-cr-s",v("bybit")-cap("bybit"),cap("bybit"))}}
     if(!T||!T.dias||!T.dias.length)return;
-    const D=T.dias,ult=D[D.length-1],vh=ult.fx+ult.cr;
-    put("fd-u-hoje",pctBR(vh/ult.capital),vh);put("fd-u-hoje-s",`${sinal(vh)} no dia · ${FMT.dia(ult.dia)}, fechado + aberto`);
+    const D=T.dias,ult=D[D.length-1],vh=ult.fx+ult.cr,ab=T.aberto?+T.aberto.total||0:0;
+    // 20/12/2026: o dia mostra só o que fechou; o que está em aberto (inclusive posições de dias anteriores) vai à parte
+    put("fd-u-hoje",pctBR(vh/ult.capital),vh);put("fd-u-hoje-s",`${sinal(vh)} fechado no dia · ${FMT.dia(ult.dia)} · em aberto agora ${sinal(ab)}`);
     // curva: lucro acumulado ÷ capital depositado até cada dia; aportes marcados, fora do lucro
     const pts=[{d:null,v:0,ap:0}].concat(D.map((x,i)=>({d:x.dia,v:x.acum/x.capital,ap:i?x.aporte_fx+x.aporte_cr:0})));
+    pts[pts.length-1].v=(ult.acum+ab)/ult.capital;  // o ponto de agora inclui o aberto, como o retorno do topo
     const box=$("fd-u-g"),W=Math.max(300,box.clientWidth||900),H=220,m={l:52,r:12,t:16,b:24};
     const lo=Math.min(0,...pts.map(p=>p.v)),hi=Math.max(.001,...pts.map(p=>p.v)),X=i=>m.l+(W-m.l-m.r)*i/Math.max(1,pts.length-1),Y=v=>m.t+(H-m.t-m.b)*(1-(v-lo)/(hi-lo||1));
     const grade=[0,.25,.5,.75,1].map(f=>lo+(hi-lo)*f).map(v=>`<line x1="${m.l}" x2="${W-m.r}" y1="${Y(v).toFixed(1)}" y2="${Y(v).toFixed(1)}" class="fd-gr"/><text x="${m.l-6}" y="${(Y(v)+4).toFixed(1)}" class="fd-ex" text-anchor="end">${pctBR(v,1).replace("+","")}</text>`).join("");
