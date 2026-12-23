@@ -1,16 +1,16 @@
 {
- "exportado": "2026-12-23T21:09:56+00:00",
+ "exportado": "2026-12-23T21:15:56+00:00",
  "hfm": {
   "saldo": 1561.58,
-  "patrimonio": 1590.18,
+  "patrimonio": 1589.3,
   "capital": 1498.0
  },
  "bybit": {
-  "saldo": 3573.2,
-  "patrimonio": 3577.0,
-  "exportado": "2026-12-23T21:09:56+00:00",
+  "saldo": 3573.23,
+  "patrimonio": 3577.67,
+  "exportado": "2026-12-23T21:15:55+00:00",
   "capital": 3406.46
  },
  "capital": 4904.46,
- "total": 5167.18
+ "total": 5166.97
 }
